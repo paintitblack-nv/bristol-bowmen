@@ -13,6 +13,65 @@
     height: 250px;
     object-fit: cover;
 }
+/* General styles */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+section {
+    padding: 3rem 0;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 25px;
+    padding: 0.6rem 1.5rem;
+    transition: opacity 0.3s ease;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Cards */
+.card {
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    padding: 2rem 0;
+    text-align: center;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
 /* HERITAGE */
 body.heritage { background:#f7f1e3; color:#2b2b26; font-family:'Inter',sans-serif; }
 body.heritage h1, body.heritage h2, body.heritage h3,
@@ -50,3 +109,22 @@ body.heritage .btn-warning { background:#b45309; border-color:#b45309; color:#ff
 body.heritage .btn-warning:hover { background:#92400e; border-color:#92400e; color:#fff; }
 
 body.heritage .form-control, body.heritage .form-select { background:#fff; border:1px solid #b8a888; }
+body.heritage .col-lg-3 { padding: 0; margin-bottom: 0 !important; }
+body.heritage .gallery-img { display: block; border-radius: 0; } 
+body.heritage .col-lg-3 { margin-top: 0; }
+body.heritage .gallery-img { transition: opacity 0.3s ease; }
+body.heritage .gallery-img:hover { opacity: 0.85; }
+/* Small screens */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    section {
+        padding: 2rem 0;
+    }
+
+    body.heritage .gallery-img {
+        height: 180px;
+    }
+}
