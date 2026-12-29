@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bristol Bowmen | Archery Club in Bristol</title>
+    <title>Join Us | Bristol Bowmen</title>
     <meta name="description" content="Bristol Bowmen Archery Club. Friendly target archery in Bristol for beginners and experienced archers">
     <meta name="keywords" content="archery, Bristol, archery club, bow, target archery, beginners">
        <!--bootstrap link-->
@@ -25,105 +25,59 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        <a class="nav-link" href="index.html">Home</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="gallery.html">Gallery</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="join.html">Join Us</a>
+                        <a class="nav-link active" aria-current="page" href="join.html">Join Us</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
-        <!-- Hero Section -->
+        <!-- join Section -->
     <main>
-        <section class="hero text-center text-white d-flex align-items-center">
-            <div class="container">
-                <h1 class="display-4 fw-bold">Welcome to Bristol Bowmen</h1>
-                <p class="lead">Friendly target archery in the heart of Bristol. Beginners welcome, equipment provided, first session free.</p>
-                <a href="join.html" class="btn btn-warning btn-lg me-2">Join Us</a>
-                <a href="gallery.html" class="btn btn-outline-light btn-lg">View Gallery</a>
-            </div>
-        </section>
-                <!-- About Section -->
-        <section class="py-5">
-            <div class="container">
-                <h2 class="text-center mb-4">Why Join Bristol Bowmen?</h2>
-                <div class="row g-4">
-                    <div class="col-md-4">
-                        <div class="card h-100 text-center">
-                            <div class="card-body">
-                                <h3 class="card-title">🎯 Beginners Welcome</h3>
-                                <p class="card-text">Never picked up a bow? Our coaches will have you hitting the target in your first session.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="card h-100 text-center">
-                            <div class="card-body">
-                                <h3 class="card-title">🏹 Equipment Provided</h3>
-                                <p class="card-text">Bows, arrows and safety gear are all included. Just bring yourself.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="card h-100 text-center">
-                            <div class="card-body">
-                                <h3 class="card-title">👥 Friendly Community</h3>
-                                <p class="card-text">Social shoots, club competitions and plenty of tea. All ages and abilities welcome.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-                <!-- Session Times -->
-        <section class="py-5 bg-light">
-            <div class="container">
-                <h2 class="text-center mb-4">Weekly Sessions</h2>
-                <div class="table-responsive">
-                    <table class="table table-striped text-center">
-                        <thead class="table-dark">
-                            <tr>
-                                <th scope="col">Day</th>
-                                <th scope="col">Time</th>
-                                <th scope="col">Session</th>
-                                <th scope="col">Location</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Tuesday</td>
-                                <td>6pm - 8pm</td>
-                                <td>Beginners Coaching</td>
-                                <td>Eastville Park</td>
-                            </tr>
-                            <tr>
-                                <td>Thursday</td>
-                                <td>6pm - 9pm</td>
-                                <td>Club Practice</td>
-                                <td>Eastville Park</td>
-                            </tr>
-                            <tr>
-                                <td>Saturday</td>
-                                <td>10am - 1pm</td>
-                                <td>Open Shoot & Competitions</td>
-                                <td>Eastville Park</td>
-                            </tr>
-                            <tr>
-                                <td>Sunday</td>
-                                <td>10am - 12pm</td>
-                                <td>Family & Junior Session</td>
-                                <td>Eastville Park</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
+        <section class="container py-5">
+  <h1 class="text-center mb-4">Join Bristol Bowmen</h1>
+  <p class="lead text-center mb-5">New to archery or an experienced shot looking for a club? Fill in the form below and we'll be in touch about taster sessions and membership.</p>
 
+  <form action="https://formdump.codeinstitute.net/" method="post" class="col-md-8 mx-auto">
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <label for="first-name" class="form-label">First name</label>
+        <input type="text" class="form-control" id="first-name" name="first_name" required>
+      </div>
+      <div class="col-md-6 mb-3">
+        <label for="last-name" class="form-label">Last name</label>
+        <input type="text" class="form-control" id="last-name" name="last_name" required>
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label">Email address</label>
+      <input type="email" class="form-control" id="email" name="email" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="experience" class="form-label">Experience level</label>
+      <select class="form-select" id="experience" name="experience" required>
+        <option value="">Please select</option>
+        <option value="beginner">Complete beginner</option>
+        <option value="some">Some experience</option>
+        <option value="experienced">Experienced archer</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label for="message" class="form-label">Anything you'd like to ask us?</label>
+      <textarea class="form-control" id="message" name="message" rows="4"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Send enquiry</button>
+  </form>
+</section>
     </main>
         <!-- Footer -->
     <footer class="bg-dark text-white text-center py-4">
