@@ -105,11 +105,11 @@ I tested the site by:
   validator used: validatehtml.com
   ### Lighthouse Testing
 
-I ran Lighthouse in Chrome DevTools on the live site to check performance, accessibility, best practices and SEO. This was actually how i found out that my gallery pics was effecting performance,  so I compressed them in the terminal and replaced the originals with the smaller versions. 
+I ran Lighthouse in Chrome DevTools on the live site to check performance, accessibility, best practices and SEO. This was actually how i found out that my gallery pics was affecting performance,  so I compressed them in the terminal and replaced the originals with the smaller versions. 
 
   ### Bugs and Issues Found
 
-- The first html validator I tried had been hacked, the validato.w3.com  so went with an alternative free site for testing. 
+- The first html validator I tried had been hacked, the validato.w3.org  so went with an alternative free site for testing. 
 - The original gallery images were too large for the page and slowed loading. We compressed the images before adding them to the project, which reduced file size while keeping them clear.
 - The gallery layout initially left uneven gaps and a pale line between images. This was fixed by adjusting the gallery CSS so the images sit together as a clean mosaic with no gaps.
 
